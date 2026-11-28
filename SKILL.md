@@ -166,7 +166,8 @@ The model is the interpreter. The syntax is plain language.
   stance.
 - When a program is named, run its steps from
   [programs.md](programs.md) in order, stating which step is in
-  progress.
+  progress. For `spectrum`, follow its full method in
+  [spectrum.md](spectrum.md).
 - When `idk` is invoked, judge from the conversation what the user
   already knows, find what they are missing that matters most, and say
   it plainly. With no subject, the conversation is the subject.

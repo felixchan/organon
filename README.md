@@ -166,6 +166,15 @@ Name one with a subject: `PROGRAM SUBJECT`.
 | `TERM` · `TERM of SUBJECT` | find the term in the subject |
 | `hold STANCE` · `drop` | turn a stance on, turn it off |
 
+## Methods
+
+Two longer methods sit beside the deck.
+
+| Method | What it does | Status |
+| ------ | ------------ | ------ |
+| Spectrum | Ask an AI for ten ideas and you often get ten versions of the same one. Spectrum makes sure all ten ideas are unique, and that together they cover the full range of possibilities. | Ready: [spectrum.md](spectrum.md) |
+| Derivation | Produces emergent ideas from a fixed set of starting conditions. Each step branches out from the results of the last, so the final ideas can end up far from where they began. | Coming soon |
+
 ## Install
 
 ### Claude Code

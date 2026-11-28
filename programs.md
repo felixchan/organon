@@ -15,3 +15,6 @@ progress as the work proceeds.
 | `slice` | split by dimension · options for the cuts · the blindspot of each · pick the cut the question names, compose at most two | asking how else a subject can be divided |
 | `variety` | options N under exclusion: each variant differs from every earlier one at the root | a brainstorm where every idea is new |
 | `spectrum` | split each slot into the family of things it can be · mint the open dimensions the results vary along · give each slot a cell in those dimensions before anything is written · options inside the cell · count the spread · mint the names last | variety across a fixed set: one thing for each of N fixed slots, where `variety` gives N variants of one thing |
+
+The full method for `spectrum`, with its checks and rules, is in
+[spectrum.md](spectrum.md).
