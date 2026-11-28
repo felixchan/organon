@@ -1,6 +1,6 @@
 # Organon
 
-> A Grammar for thinking.
+> _A grammar for thinking._
 
 The Organon is a tool for exploring ideas with AI. Modeled after the
 natural mind, it turns ways of thinking into a set of named moves and
